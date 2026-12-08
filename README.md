@@ -3,7 +3,7 @@
 <img src="docs/media/hero.svg" alt="Beyond Horizon — a Schwarzschild black hole with a Doppler-beamed accretion disk and its lensed far side, switching from poster to edge-on view" width="100%">
 
 <p>
-  <a href="https://beyond-horizon-omega.vercel.app/explore.html"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-enter%20the%20simulation-ffb15c?style=for-the-badge&labelColor=020104"></a>
+  <a href="https://beyond-horizon.kutluhangil.dev/explore.html"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-enter%20the%20simulation-ffb15c?style=for-the-badge&labelColor=020104"></a>
   <img alt="WebGL2" src="https://img.shields.io/badge/WebGL2-per--pixel%20geodesics-ff5e3a?style=for-the-badge&labelColor=020104">
   <img alt="No build" src="https://img.shields.io/badge/build%20step-none-8fb8ff?style=for-the-badge&labelColor=020104">
   <img alt="Metric" src="https://img.shields.io/badge/metric-Schwarzschild-ffb15c?style=for-the-badge&labelColor=020104">
@@ -12,7 +12,7 @@
 <p><em>A physically based black hole, raytraced live: one null geodesic integrated per pixel, every frame.<br>
 No server, no mesh, no pre-rendered footage. Just WebGL2 and plain ES modules.</em></p>
 
-<a href="https://beyond-horizon-omega.vercel.app/explore.html"><img src="repair-evidence/after_poster.png" alt="The black hole from the poster vantage: lensed disk and photon ring" width="100%"></a>
+<a href="https://beyond-horizon.kutluhangil.dev/explore.html"><img src="repair-evidence/after_poster.png" alt="The black hole from the poster vantage: lensed disk and photon ring" width="100%"></a>
 
 </div>
 
